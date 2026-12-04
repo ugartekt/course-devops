@@ -5,7 +5,7 @@ on:
     branches: [ "main" ]
 
 env:
-  IMAGE_BASE_NAME: ugarte/apicontacts
+  IMAGE_BASE_NAME: ugartekt/apicontacts
 
 jobs:
   API_Image:
